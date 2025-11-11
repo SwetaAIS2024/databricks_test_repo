@@ -1,0 +1,6 @@
+{
+  "input_cloud": "aws",
+  "input_include_feature_store": "yes",
+  "input_schema_name": "db_testing_schema",
+  "input_inference_table_name": "main.db_testing_schema.predictions"
+}

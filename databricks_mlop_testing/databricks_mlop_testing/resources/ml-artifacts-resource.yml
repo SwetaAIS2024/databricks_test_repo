@@ -1,0 +1,28 @@
+# Allow users to read the experiment 
+common_permissions: &permissions
+  permissions:
+    - level: CAN_READ
+      group_name: users
+
+# Allow users to execute models in Unity Catalog
+grants: &grants
+  grants:
+    - privileges:
+        - EXECUTE
+      principal: https://dbc-8c7b598d-3d39.cloud.databricks.com/browse/folders/1066969800395151?o=340346251662566
+
+# Defines model and experiments
+resources:
+  registered_models:
+      model:
+        name: ${var.model_name}
+        catalog_name: ${var.catalog_name}
+        schema_name: db_testing_schema
+        comment: Registered model in Unity Catalog for the "databricks_mlop_testing" ML Project for ${bundle.target} deployment target.
+        <<: *grants
+
+  experiments:
+    experiment:
+      name: ${var.experiment_name}
+      <<: *permissions
+      description: MLflow Experiment used to track runs for databricks_mlop_testing project.

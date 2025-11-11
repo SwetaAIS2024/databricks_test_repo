@@ -1,0 +1,13 @@
+{
+  "input_root_dir": "databricks_mlop_testing",
+  "input_cloud": "aws",
+  "input_cicd_platform": "github_actions",
+  "input_default_branch": "db_testing_main_staging_branch",
+  "input_release_branch": "db_testing_release_branch",
+  "cloud_specific_node_type_id": "v0.236.0",
+  "input_cli_version": "v0.236.0",
+  "test_catalog_name": "db_testing_int_UC_resources",
+  "staging_catalog_name": "db_testing_staing_UC_resources",
+  "prod_catalog_name": "db_testing_prod_UC_resources",
+  "input_docker_image": "databricksfieldeng/mlopsstacks:latest"
+}
